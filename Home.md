@@ -1,1 +1,1 @@
-Welcome to the houston wiki!
+Houston is currently in rapid development. Consider all information on the wiki non complete, and possibly incorrect. If you have any questions please feel free to [file an issue](https://github.com/elementary/houston/issues/new) or [message on gitter](https://gitter.im/elementary/houston).
