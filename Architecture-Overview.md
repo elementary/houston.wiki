@@ -1,5 +1,3 @@
-## Architecture Overview
-
 * HTML/CSS/JS
 * [Node.js](https://nodejs.org/en/) backend
 * [GitHub OAuth API](https://developer.github.com/v3/oauth/) via
