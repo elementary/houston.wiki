@@ -3,7 +3,6 @@ set up is easy, and we've prepared a short guide to walk you through
 step-by-step. Just follow along below, and if you have any issues, don't
 hesitate to [ask for help](https://github.com/elementary/houston/issues/new).
 
-
 ## Configuration
 
 1. You'll need to set up Houston's config file, `config.js`. Copy the config
@@ -61,3 +60,9 @@ hesitate to [ask for help](https://github.com/elementary/houston/issues/new).
 
 2. run `npm install` to fetch needed dependencies.
 3. Start the server with `npm run master` and start the slave with `npm run slave`.
+
+## Accessing
+
+Open up a browser and visit http://localhost:3000, and you should see the
+Houston website. Congratulations! Please take this time to read
+the [contributing](CONTRIBUTING.md) guidelines before submitting code or issues.
