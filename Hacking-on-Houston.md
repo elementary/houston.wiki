@@ -4,7 +4,7 @@ step-by-step. Just follow along below, and if you have any issues, don't
 hesitate to [ask for help](https://github.com/elementary/houston/issues/new).
 
 
-#### Configuration
+## Configuration
 
 1. You'll need to set up Houston's config file, `config.js`. Copy the config
   file template:
@@ -46,3 +46,18 @@ hesitate to [ask for help](https://github.com/elementary/houston/issues/new).
     hook: false
   }
   ```
+
+## Running
+
+1. Install MongoDB
+
+  `sudo apt-get install mongodb`
+
+2. Install node and npm
+
+    Depending on your distribution of choice, you might need to download and
+    compile node from the [website](https://nodejs.org). Keep in mind that
+    Houston requires node version `4.2.6` or above.
+
+2. run `npm install` to fetch needed dependencies.
+3. Start the server with `npm run master` and start the slave with `npm run slave`.
