@@ -3,7 +3,24 @@ set up is easy, and we've prepared a short guide to walk you through
 step-by-step. Just follow along below, and if you have any issues, don't
 hesitate to [ask for help](https://github.com/elementary/houston/issues/new).
 
+## Requirements
+
+Firstly, you will need `node`. This is due to the advance features we use in Houston.
+
+Depending on your distribution of choice, you might need to download and compile node from the [website](https://nodejs.org). Keep in mind that
+Houston requires node version `5.0.0` or above.
+
+Second, you will need `mongodb` as a database.
+
+`sudo apt-get install mongodb`
+
+And lastly you will need `aptly` for repo management.
+
+Please direct your attention to the [Aptly download page](http://www.aptly.info/download/) for details on installing and running.
+
 ## Configuration
+
+### Houston
 
 1. You'll need to set up Houston's config file, `config.js`. Copy the config
   file template:
@@ -46,23 +63,37 @@ hesitate to [ask for help](https://github.com/elementary/houston/issues/new).
   }
   ```
 
+### Aptly
+
+Houston's repository schema, while flexible, does make assumptions on your
+setup. First, you will need two repositories. By default they should be named
+'review' and 'houston'.
+
+On release of a new project, Houston will automatically update your published
+repository with a newly created snapshot. This means that your stable repo will
+never be directly published, but instead, an easily manageable snapshot will.
+As such, you will need a
+[blank snapshot](http://www.aptly.info/doc/aptly/snapshot/create/) for both
+repositories. After that you will want to
+[publish](http://www.aptly.info/doc/aptly/publish/snapshot/) the blank snapshots
+as a placeholder.
+
+tl;dr: Run these commands on a local instance of Aptly after you get it setup
+and you _should_ have be all setup for Houston.
+```bash
+sudo aptly repo create review
+sudo aptly repo create houston
+sudo aptly snapshot create review empty
+sudo aptly snapshot create houston empty
+sudo aptly publish snapshot -architectures=amd64,armhf -distribution=xenial review
+sudo aptly publish snapshot -architectures=amd64,armhf -distribution=xenial houston
+```
+
 ## Running
 
-1. Install MongoDB
-
-  `sudo apt-get install mongodb`
-
-2. Install node and npm
-
-    Depending on your distribution of choice, you might need to download and
-    compile node from the [website](https://nodejs.org). Keep in mind that
-    Houston requires node version `4.2.6` or above.
-
-2. run `npm install` to fetch needed dependencies.
-3. Start the server with `npm run master` and start the slave with `npm run slave`.
+After configuration, running Houston is straightforward, just run `npm install` to fetch needed dependencies and then `npm start` to start all the processes.
 
 ## Accessing
 
 Open up a browser and visit http://localhost:3000, and you should see the
-Houston website. Congratulations! Please take this time to read
-the [contributing](CONTRIBUTING.md) guidelines before submitting code or issues.
+Houston website. Congratulations!
