@@ -91,7 +91,11 @@ sudo aptly publish snapshot -architectures=amd64,armhf -distribution=xenial hous
 
 ## Running
 
-After configuration, running Houston is straightforward, just run `npm install` to fetch needed dependencies and then `npm start` to start all the processes.
+After configuration, running Houston is straightforward, just run:
+
+1. `npm install` to fetch needed dependencies
+2. `npm run build` to build Houston
+3. `npm run houston` to start all the processes.
 
 ## Accessing
 
