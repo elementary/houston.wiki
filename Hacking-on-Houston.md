@@ -5,7 +5,7 @@ hesitate to [ask for help](https://github.com/elementary/houston/issues/new).
 
 ## Requirements
 
-Firstly, you will need `node`. This is due to the advance features we use in Houston.
+Firstly, you will need `node`. This is due to the advanced features we use in Houston.
 
 Depending on your distribution of choice, you might need to download and compile node from the [website](https://nodejs.org). Keep in mind that
 Houston requires node version `5.0.0` or above.
