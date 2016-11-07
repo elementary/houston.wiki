@@ -86,6 +86,6 @@ Unit tests are an important feature to make sure houston is usable by everyone. 
 
 Our web server uses [koa](http://koajs.com/) on the backend, so for any information not found here please look at the [koa documentation](http://koajs.com/).
 
-If there is an error in the controller, it should be thrown with `throw new ctx.Mistake(500, 'mistakes were made')`. This will ensure that the appropriate response code is set, and who a message if applicable. For more information on how this class works see the [mistake class](https://github.com/elementary/houston/blob/master/lib/mistake.js).
+If there is an error in the controller, it should be thrown with `throw new ctx.Mistake(500, 'mistakes were made')`. This will ensure that the appropriate response code is set, and who a message if applicable. For more information on how this class works see the [mistake class](https://github.com/elementary/houston/blob/master/src/lib/mistake.js).
 
 If the page is a machine facing page like an api or hook, it should abide by [JSON Api](http://jsonapi.org/) spec. This provides a consistent, easy to use interface for other developers.
