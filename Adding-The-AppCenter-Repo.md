@@ -4,7 +4,8 @@
 
 2. Get repository management tools, without pulling in Ubuntu packages like `unattended-upgrades`
 
-        sudo apt update && sudo apt install software-properties-common --no-install-recommends
+        sudo apt update
+        sudo apt install software-properties-common --no-install-recommends
 
 3. Add the repository and update your software sources
 
