@@ -9,5 +9,5 @@
 
 3. Add the repository and update your software sources
 
-        sudo add-apt-repository 'deb [arch=amd64] https://packages.elementary.io/apphub xenial main'
+        sudo add-apt-repository 'deb [arch=amd64] https://packages.elementary.io/appcenter xenial main'
         sudo apt update
