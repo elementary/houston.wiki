@@ -1,5 +1,7 @@
 The submission process for AppCenter is broken down into a few simple steps. The step that you're currently on is indicated by an icon inside of a colored bubble. Hovering over that bubble with your cursor will display a tooltip with more information.
 
+### Publishing Your App
+
 1. **Install the AppCenter Dashboard GitHub Integration**
 
     Before AppCenter Dashboard can import and publish your repos, you'll need to install the [AppCenter Dashboard GitHub Integration](https://github.com/integration/appcenter).
@@ -16,17 +18,16 @@ The submission process for AppCenter is broken down into a few simple steps. The
 
     If a new release is available on GitHub, you'll be able to submit this release for publishing. After clicking the button, AppCenter Dashboard will automatically import your repository and begin testing. It is important to [make changes to your app's monetization status](https://github.com/elementary/houston/wiki/Submission-Process#monetizing-with-stripe) before completing this step.
 
-4. **Testing**
+### Waiting for Testing
+This step is denoted by a clock, rotating arrows, or a person icon in a yellow bubble.
 
-    This step is denoted by a clock,rotating arrows, or a person icon in a yellow bubble.
+Depending on demand, you may have to wait while AppCenter Dashboard is running test on other apps. This status denotes that your app is line for testing, but testing has not yet begun. When space is available, AppCenter Dashboard will perform automated tests on your app. After automated testing has completed, your app will await review by a human. Depending on demand, this may take several days.
 
-    Depending on demand, you may have to wait while AppCenter Dashboard is running test on other apps. This status denotes that your app is line for testing, but testing has not yet begun. When space is available, AppCenter Dashboard will perform automated tests on your app. After automated testing has completed, your app will await review by a human. Depending on demand, this may take several days.
+### Available on AppCenter
 
-5. **Available on AppCenter**
+This status is denoted by a check mark icon in a green bubble.
 
-    This status is denoted by a check mark icon in a green bubble.
-
-    When your app passes automated testing and human review, it will become available in [the AppCenter Repository](https://github.com/elementary/houston/wiki/Adding-The-AppCenter-Repo).
+When your app passes automated testing and human review, it will become available in [the AppCenter Repository](https://github.com/elementary/houston/wiki/Adding-The-AppCenter-Repo). If you wish to [publish an update](https://github.com/elementary/houston/wiki/Publishing-Updates), you can restart the submission process by creating a new release on GitHub.
 
 ### Issues That Must Be Resolved
 This status is denoted by an exclamation mark inside a triangle.
