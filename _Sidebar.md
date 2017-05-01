@@ -1,6 +1,8 @@
 ### For Users
 [Submission Process](https://github.com/elementary/houston/wiki/Submission-Process)
 
+[Monetizing Your App](https://github.com/elementary/houston/wiki/Monetizing-Your-App)
+
 [Publishing Updates](https://github.com/elementary/houston/wiki/Publishing-Updates)
 
 [Adding The AppCenter Repo](https://github.com/elementary/houston/wiki/Adding-The-AppCenter-Repo)
