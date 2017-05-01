@@ -13,3 +13,5 @@ It must be a native Gtk3 app. Web apps, Electron apps, Qt apps, and other non-na
 
 ### Legal Requirements
 You must have permission to redistribute any software you attempt to publish through AppCenter. If you are not the copyright holder or the source code is not openly licensed, you likely do not have permission to redistribute the software.
+
+You must have permission to use any trademarks in your software or its metadata.
