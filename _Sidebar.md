@@ -1,4 +1,5 @@
 ### For Users
+[Submission Process](https://github.com/elementary/houston/wiki/Submission-Process)
 [Adding The AppCenter Repo](https://github.com/elementary/houston/wiki/Adding-The-AppCenter-Repo)
 
 
