@@ -16,7 +16,7 @@ The submission process for AppCenter is broken down into a few simple steps. The
 
     This step is denoted by an up arrow icon in a green bubble.
 
-    If a new release is available on GitHub, you'll be able to submit this release for publishing. After clicking the button, AppCenter Dashboard will automatically import your repository and begin testing. It is important to [make changes to your app's monetization status](https://github.com/elementary/houston/wiki/Submission-Process#monetizing-with-stripe) before completing this step.
+    If a new release is available on GitHub, you'll be able to submit this release for publishing. After clicking the button, AppCenter Dashboard will automatically import your repository and begin testing. It is important to [make changes to your app's monetization status](https://github.com/elementary/houston/wiki/Monetizing-Your-App) before completing this step.
 
 ### Waiting for Testing
 This step is denoted by a clock, rotating arrows, or a person icon in a yellow bubble.
@@ -33,7 +33,3 @@ When your app passes automated testing and human review, it will become availabl
 This status is denoted by an exclamation mark inside a triangle.
 
 If your app fails either human or automated testing, new issues reports will be generated in your issue tracker on GitHub. You will need to correct these issues, create a new release of your app, and return to AppCenter Dashboard to begin the submission process again.
-
-### Monetizing with Stripe
-
-At any time, you can select the "$" icon to link your Stripe account and enable payments for your app in AppCenter. However, this change will only apply to your app at submission time. To link a new account or unlink an account you will need to create a new release and submit it for publishing.
