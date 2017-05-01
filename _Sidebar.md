@@ -1,4 +1,6 @@
 ### For Users
+[Before You Publish](https://github.com/elementary/houston/wiki/Before-You-Publish)
+
 [Submission Process](https://github.com/elementary/houston/wiki/Submission-Process)
 
 [Monetizing Your App](https://github.com/elementary/houston/wiki/Monetizing-Your-App)
