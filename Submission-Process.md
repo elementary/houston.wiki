@@ -14,7 +14,7 @@ The submission process for AppCenter is broken down into a few simple steps. The
 
     This step is denoted by an up arrow icon in a green bubble.
 
-    If a new release is available on GitHub, you'll be able to submit this release for publishing. After clicking the button, AppCenter Dashboard will automatically import your repository and begin testing. It is important to make changes to your app's monetization status before completing this step.
+    If a new release is available on GitHub, you'll be able to submit this release for publishing. After clicking the button, AppCenter Dashboard will automatically import your repository and begin testing. It is important to [make changes to your app's monetization status](https://github.com/elementary/houston/wiki/Submission-Process#monetizing-with-stripe) before completing this step.
 
 4. **Testing**
 
