@@ -10,7 +10,7 @@ The submission process for AppCenter is broken down into a few simple steps. The
 
     This step is denoted by the tag icon in a light grey bubble.
 
-    Before you can publish your app, you'll need to [release it on GitHub](https://help.github.com/articles/creating-releases/). It is important that you use a [Semantic Versioning Number](http://semver.org/) when releasing. AppCenter Dashboard will try to sanitize your version number if it is not a proper Semver, but this may not succeed or have unintended results.
+    Before you can publish your app, you'll need to [release it on GitHub](https://help.github.com/articles/creating-releases/). It is important that you use a [Semantic Versioning Number](http://semver.org/) without a pre-release tag when releasing. AppCenter Dashboard will try to sanitize your version number if it is not a proper Semver, but this may not succeed or have unintended results.
 
 3. **Submit for Review**
 
