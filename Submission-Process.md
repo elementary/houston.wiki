@@ -21,7 +21,7 @@ The submission process for AppCenter is broken down into a few simple steps. The
 ### Waiting for Testing
 This step is denoted by a clock, rotating arrows, or a person icon in a yellow bubble.
 
-Depending on demand, you may have to wait while AppCenter Dashboard is running test on other apps. This status denotes that your app is line for testing, but testing has not yet begun. When space is available, AppCenter Dashboard will perform automated tests on your app. After automated testing has completed, your app will await review by a human. Depending on demand, this may take several days.
+Depending on demand, you may have to wait while AppCenter Dashboard is running test on other apps. When space is available, AppCenter Dashboard will perform automated tests on your app. After automated testing has completed, your app will await review by a human. Depending on demand, this may take several days.
 
 ### Available on AppCenter
 
