@@ -1,3 +1,5 @@
+You can add the AppCenter repository to an elementary OS 0.4 Loki system for testing. Bear in mind that adding this repository will not upgrade you to the development version of AppCenter, so new AppCenter features like payments will not be available to you.
+
 1. Get the repository key
 
         wget -qO - https://packages.elementary.io/key.asc | sudo apt-key add -
