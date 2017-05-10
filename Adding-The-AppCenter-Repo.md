@@ -1,4 +1,6 @@
-You can add the AppCenter repository to an elementary OS 0.4 Loki system for testing. Bear in mind that adding this repository will not upgrade you to the development version of AppCenter, so new AppCenter features like payments will not be available to you.
+You can add the AppCenter repository to an elementary OS 0.4 Loki system for testing. Bear in mind that adding this repository will not upgrade you to the latest version of AppCenter, so new AppCenter features like payments will not be available to you by adding this repo.
+
+The following commands must be executed in Terminal and some of them require administrator privileges:
 
 1. Get the repository key
 
