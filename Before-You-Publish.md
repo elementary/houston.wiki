@@ -11,7 +11,7 @@ It must install icons to `/usr/share/icons/hicolor` in 32px, 48px, 64px, and 128
 
 It must come with [Debian packaging](https://elementary.io/docs/code/getting-started#packaging). elementary OS uses Debian packages to manage software installation and updates. Your app cannot be downloaded without it.
 
-It must be a native Gtk3 app. Web apps, Electron apps, Qt apps, and other non-native apps will be rejected during the review process.
+It must be a native Gtk3 app. Web apps, Electron apps, Qt apps, and other non-native apps will be rejected during the review process. An exception to this rule would be for games, in which case as long as they use the native system window decorations, it should be okay.
 
 ### Legal Requirements
 You must have permission to redistribute any software you attempt to publish through AppCenter. If you are not the copyright holder or the source code is not openly licensed, you likely do not have permission to redistribute the software.
