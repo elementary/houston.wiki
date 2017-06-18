@@ -1,0 +1,13 @@
+elementary provides badges for your GitHub README. Badges will automatically open AppCenter or redirect to elementary.io based on OS detection. They look like this:
+
+[![Get it on AppCenter](https://appcenter.elementary.io/badge.svg)](https://appcenter.elementary.io/com.github.USER.REPO)﻿
+
+Markdown:
+```
+[![Get it on AppCenter](https://appcenter.elementary.io/badge.svg)](https://appcenter.elementary.io/com.github.USER.REPO)﻿
+```
+
+HTML:
+```
+<a href="https://appcenter.elementary.io/com.github.USER.REPO"><img src="https://appcenter.elementary.io/badge.svg" alt="Get it on AppCenter"></a>
+```
