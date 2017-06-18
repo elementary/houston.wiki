@@ -11,3 +11,5 @@ HTML:
 ```
 <a href="https://appcenter.elementary.io/com.github.USER.REPO"><img src="https://appcenter.elementary.io/badge.svg" alt="Get it on AppCenter"></a>
 ```
+
+Make sure to replace `com.github.USER.REPO` in the URL with the ID for your app
