@@ -9,6 +9,8 @@
 
 [Adding The AppCenter Repo](https://github.com/elementary/houston/wiki/Adding-The-AppCenter-Repo)
 
+[Markdown Badges](https://github.com/elementary/houston/wiki/Markdown-Badges)
+
 
 ### For Contributors
 [Hacking On Houston](https://github.com/elementary/houston/wiki/Hacking-on-Houston)
