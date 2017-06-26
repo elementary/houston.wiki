@@ -29,7 +29,7 @@ At this point, the approved application will be moved into the stable repo, and
 available to all users of elementary OS. We will be using
 [aptly](https://github.com/smira/aptly) behind nginx to host the repository.
 Ultimately this repository will be the focus of
-[AppCenter](https://launchpad.net/appcenter) and the elementary OS 3rd party
+[AppCenter](https://github.com/elementary/appcenter) and the elementary OS 3rd party
 app ecosystem.
 
 [Learn more](https://docs.google.com/a/elementaryos.org/document/d/1nHCnxNpaQI8G2VdJKFeri12krLpgtUQllMj8_PdZ7P8/edit?usp=sharing)
