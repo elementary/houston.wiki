@@ -27,7 +27,7 @@ Depending on demand, you may have to wait while AppCenter Dashboard is running t
 
 This status is denoted by a check mark icon in a green bubble.
 
-When your app passes automated testing and human review, it will become available in [the AppCenter Repository](https://github.com/elementary/houston/wiki/Adding-The-AppCenter-Repo). If you wish to [publish an update](https://github.com/elementary/houston/wiki/Publishing-Updates), you can restart the submission process by creating a new release on GitHub.
+When your app passes automated testing and human review, it will become available in AppCenter in elementary OS Loki 0.4.1. If you wish to [publish an update](https://github.com/elementary/houston/wiki/Publishing-Updates), you can restart the submission process by creating a new release on GitHub.
 
 ### Issues That Must Be Resolved
 This status is denoted by an exclamation mark inside a triangle.
