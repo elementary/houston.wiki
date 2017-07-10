@@ -10,9 +10,9 @@ Firstly, you will need `node`. This is due to the advanced features we use in Ho
 Depending on your distribution of choice, you might need to download and compile node from the [website](https://nodejs.org). Keep in mind that
 Houston requires node version `5.0.0` or above.
 
-Second, you will need `mongodb` as a database.
+Second, you will need `mongodb` as a database, and `libssl` as a dependency.
 
-`sudo apt-get install mongodb`
+`sudo apt-get install mongodb libssl-dev`
 
 And lastly you will need `aptly` for repo management.
 
