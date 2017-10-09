@@ -102,7 +102,7 @@ sudo aptly publish snapshot -architectures=amd64,armhf -distribution=xenial hous
 After configuration, running AppCenter Dashboard is straightforward, just run:
 
 1. `npm install` to fetch needed dependencies
-2. `npm run build` to build Houston
+2. `npm run build` to build AppCenter Dashboard
 3. `npm run houston` to start all the processes.
 
 
