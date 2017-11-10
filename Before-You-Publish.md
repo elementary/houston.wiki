@@ -1,4 +1,4 @@
-AppCenter Dashboard has a few requirements that must be met in order to publish your app. For a quick intro on writing apps for elementary OS, check out our [Getting Started](https://elementary.io/docs/code/getting-started) guide. For further developer-oriented tips, see the [Tips series on Medium](https://medium.com/elementaryos/tagged/tips).
+AppCenter Dashboard has a few requirements that must be met in order to publish your app. For a quick intro on writing apps for elementary OS, check out our [Getting Started](https://elementary.io/docs/code/getting-started) guide. For more developer-oriented tips, see the [Tips series on Medium](https://medium.com/elementaryos/tagged/tips).
 
 
 ### Technical Requirements
