@@ -41,3 +41,7 @@ Your app must comply with all applicable laws as well as the terms of any servic
 To protect both users and developers, your app's name must not be the same as or confusingly similar to an existing app in AppCenter, as determined by app reviewers. 
 
 Your app should not be named generically like "Web Browser" or "File Manager".
+
+#### App Stores
+
+Your app cannot be an "app store," as determined by app reviewers. This includes apps that look and function confusingly similarly to AppCenter, that provide software from other sources, and that facilitate payments for apps in the system repositories.
