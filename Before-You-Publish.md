@@ -44,4 +44,4 @@ Your app should not be named generically like "Web Browser" or "File Manager".
 
 #### App Stores
 
-Your app cannot be an "app store," as determined by app reviewers. This includes apps that look and function confusingly similarly to AppCenter, that provide software from other sources, and that facilitate payments for apps in the system repositories.
+Your app cannot be an "app store," as ultimately determined by app reviewers. This includes but is not limited to apps that look and function confusingly similarly to AppCenter, that provide software from other sources, and/or that facilitate payments for apps in the system repositories.
