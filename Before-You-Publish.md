@@ -23,6 +23,8 @@ For more information about the appdata.xml format see, see the [appstream specif
 
 Your app must install a [.desktop file](https://elementary.io/docs/code/getting-started#the-desktop-file) to `/usr/share/applications`. elementary OS uses a .desktop file to display your app in the applications launcher and the dock. Without this file, your app will not be visible to users.
 
+Your .desktop file must not contain `NoDisplay=true` or anything else that prevents it from showing up in the applications launcher.
+
 Your app must install icons to `/usr/share/icons/hicolor` in 32px, 48px, 64px, and 128px. These are the icon sizes that will be displayed in the Applications menu's search, grid, and category views, Multitasking View, the dock, and in AppCenter.
 
 ### Legal Requirements
