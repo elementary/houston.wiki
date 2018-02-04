@@ -7,8 +7,6 @@
 
 [Publishing Updates](https://github.com/elementary/houston/wiki/Publishing-Updates)
 
-[Adding The AppCenter Repo](https://github.com/elementary/houston/wiki/Adding-The-AppCenter-Repo)
-
 [Markdown Badges](https://github.com/elementary/houston/wiki/Markdown-Badges)
 
 
