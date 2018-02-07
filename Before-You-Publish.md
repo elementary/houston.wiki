@@ -1,7 +1,11 @@
-AppCenter Dashboard has a few requirements that must be met in order to publish your app. For a quick intro on writing apps for elementary OS, check out our [Getting Started](https://elementary.io/docs/code/getting-started) guide. For more developer-oriented tips, see the [Tips series on Medium](https://medium.com/elementaryos/tagged/tips).
+We have a few requirements and suggestions for publishing your app to AppCenter. For a quick intro on writing apps for elementary OS, check out our [Getting Started](https://elementary.io/docs/code/getting-started) guide. For more developer-oriented tips, see the [Tips series on Medium](https://medium.com/elementaryos/tagged/tips).
+
+# Requirements
+
+These are hard requirements for all apps submitted to AppCenter. Automated and human reviews will check these requirements before each app and app update is approved and released to users.
 
 
-### Technical Requirements
+## Technical Requirements
 
 Your app must be hosted in a [GitHub repository](https://elementary.io/docs/code/getting-started#pushing-to-github). AppCenter Dashboard works by importing source code from a GitHub repository and building it in a clean environment. Binaries cannot be uploaded.
 
@@ -11,7 +15,8 @@ Your app must be a native Gtk3 app. Web apps, Electron apps, Qt apps, and other 
 
 Your app must not attempt to modify, replace, or append software sources on the target system.
 
-### Metadata requirements
+
+## Metadata Requirements
 
 Your app must install an [appdata.xml file](https://elementary.io/docs/code/getting-started#appdata) to `/usr/share/metainfo`. AppCenter uses this metadata to create a listing for your app. It cannot be displayed in AppCenter without it.
 
@@ -27,7 +32,8 @@ Your .desktop file must not contain `NoDisplay=true` or anything else that preve
 
 Your app must install icons to `/usr/share/icons/hicolor` in 32px, 48px, 64px, and 128px. These are the icon sizes that will be displayed in the Applications menu's search, grid, and category views, Multitasking View, the dock, and in AppCenter.
 
-### Legal Requirements
+
+## Legal Requirements
 
 You must have permission to redistribute any software you attempt to publish through AppCenter. If you are not the copyright holder or the source code is not openly licensed, you likely do not have permission to redistribute the software.
 
@@ -36,14 +42,23 @@ You must have permission to use any trademarks in your software or its metadata.
 Your app must comply with all applicable laws as well as the terms of any services your app utilizes.
 
 
-### Other Publishing Requirements
+## Other Publishing Requirements
 
-#### Naming
+### Naming
 
 To protect both users and developers, your app's name must not be the same as or confusingly similar to an existing app in AppCenter, as determined by app reviewers. 
 
 Your app should not be named generically like "Web Browser" or "File Manager".
 
-#### App Stores
+### App Stores
 
 Your app cannot be an "app store," as ultimately determined by app reviewers. This includes but is not limited to apps that look and function confusingly similarly to AppCenter, provide software from other sources, link to an online app store, and/or facilitate payments for apps in the system repositories.
+
+
+# Suggestions
+
+For the best experience, we strongly suggest the following before you publish your app:
+
+## Use a GitHub Organization
+
+Once your app is submitted **you cannot change the GitHub account** that it is linked to. We recommend you use a GitHub organization as the owner of the repository so it can be transferred in the future if you so choose. This also makes it easier to manage community contributions.
