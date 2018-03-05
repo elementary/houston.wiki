@@ -50,6 +50,8 @@ To protect both users and developers, your app's name must not be the same as or
 
 Your app should not be named generically like "Web Browser" or "File Manager".
 
+Your app should not use "elementary", "Pantheon", or other elementary brand names in its naming scheme.
+
 ### App Stores
 
 Your app cannot be an "app store," as ultimately determined by app reviewers. This includes but is not limited to apps that look and function confusingly similarly to AppCenter, provide software from other sources, link to an online app store, and/or facilitate payments for apps in the system repositories.
