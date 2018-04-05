@@ -36,9 +36,6 @@ In order to build your app using Houston CI, Travis requires a configuration fil
         - env: DIST=loki
         - env: DIST=juno
 
-    before_install:
-      - docker pull ubuntu:18.04
-
     install:
       - npm install @elementaryos/houston
 
