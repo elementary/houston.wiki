@@ -7,6 +7,8 @@
 
 [Publishing Updates](https://github.com/elementary/houston/wiki/Publishing-Updates)
 
+[Continuous Integration](https://github.com/elementary/houston/wiki/Continuous-Integration)
+
 [Markdown Badges](https://github.com/elementary/houston/wiki/Markdown-Badges)
 
 
