@@ -15,6 +15,7 @@ Your app may be written in any language, but the front-end must be a native Gtk3
 
 Your app must not attempt to modify, replace, or append software sources on the target system.
 
+AppCenter supports publishing apps that meet these requirements; extensions or plugins (eg. to the Panel, System Settings, or other apps) are not currently supported.
 
 ## Metadata Requirements
 
