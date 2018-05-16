@@ -1,4 +1,5 @@
-### For Users
+### For App Developers
+
 [Before You Publish](https://github.com/elementary/houston/wiki/Before-You-Publish)
 
 [Submission Process](https://github.com/elementary/houston/wiki/Submission-Process)
@@ -12,7 +13,8 @@
 [Markdown Badges](https://github.com/elementary/houston/wiki/Markdown-Badges)
 
 
-### For Contributors
+### For Houston Contributors
+
 [Hacking On Houston](https://github.com/elementary/houston/wiki/Hacking-on-Houston)
 
 [Development](https://github.com/elementary/houston/wiki/Development)
