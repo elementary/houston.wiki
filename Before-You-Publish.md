@@ -81,3 +81,8 @@ Note that anyone with access to the GitHub organization will be able to manage r
 ## Human Interface Guidelines
 
 Apps should generally abide by the [elementary Human Interface Guidelines](https://elementary.io/docs/human-interface-guidelines), especially with regards to [Desktop Integration](https://elementary.io/docs/human-interface-guidelines#desktop-integration). Guidelines around [System Indicators](https://elementary.io/docs/human-interface-guidelines#system-indicators) and [Notifications](https://elementary.io/docs/human-interface-guidelines#notifications) may be strictly enforced, as it is important that apps behave as expected by users.
+
+
+## Tips for Games
+
+If your game UI properly scales when the window is resized, one easy way to support both HiDPI and loDPI (even if the engine doesn't out of the box) is simply to launch your game maximized. That way the UI will scale up no matter the resolution or scaling factor of the display.
