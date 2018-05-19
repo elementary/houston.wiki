@@ -55,11 +55,11 @@ Your app must comply with all applicable laws as well as the terms of any servic
 
 ### Naming
 
-To protect both users and developers, your app's name must not be the same as or confusingly similar to an existing app in AppCenter, as determined by app reviewers. 
+To protect both users and developers, your app's name must not be the same as or confusingly similar to an existing app in AppCenter or other brand, as determined by app reviewers. 
 
 Your app should not be named generically like "Web Browser" or "File Manager".
 
-Your app should not use "elementary", "Pantheon", or other elementary brand names in its naming scheme.
+Your app should not use "elementary", "Pantheon", or other elementary brand names in its naming scheme. It should also not be formatted with a leading lowercase "e", such as "eApp".
 
 ### App Stores
 
