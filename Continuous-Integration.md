@@ -31,30 +31,11 @@ In order to build your app using Houston CI, Travis requires a configuration fil
       directories:
         - /tmp/liftoff
 
-    matrix:
-      include:
-        - env: DIST=loki
-        - env: DIST=juno
-
     install:
       - npm install @elementaryos/houston
 
     script:
       - houston ci
-        --distribution $DIST
-
-You can find this in the form of a gist [here](https://gist.github.com/danrabbit/a5be2002e7cc70b78cc6673eb01a7e87#file-travis-yml)
-
-## Custom Configurations
-
-**Distribution**
-
-You might notice the environmental variable `DIST` (see lines 26 and 27). Here you can configure Houston CI to build against Loki, Juno, or both.
-
-    matrix:
-      include:
-        - env: DIST=loki
-        - env: DIST=juno
 
 ## Testing with Houston CI
 Depending on how you've configured Travis, Houston CI will automatically run its suite of tests on your master branch as well as any branches submitted via pull request.
