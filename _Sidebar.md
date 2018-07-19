@@ -17,6 +17,4 @@
 
 [Hacking On Houston](https://github.com/elementary/houston/wiki/Hacking-on-Houston)
 
-[Development](https://github.com/elementary/houston/wiki/Development)
-
 [Architecture Overview](https://github.com/elementary/houston/wiki/Architecture-Overview)
