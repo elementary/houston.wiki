@@ -11,7 +11,7 @@ Firstly, you will need `node`.
 
 Depending on your distribution of choice, you might need to download and compile
 node from the [website](https://nodejs.org). Keep in mind that Houston requires
-node version `5.0.0` or above.
+node version `8.0.0` or above.
 
 Second, you will need `mongodb` as a database, and `libssl` as a dependency.
 
