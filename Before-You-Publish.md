@@ -9,11 +9,19 @@ The following are **hard requirements for all apps submitted to AppCenter**. Bot
 
 Your app must be hosted in a [GitHub repository](https://elementary.io/docs/code/getting-started#pushing-to-github). AppCenter Dashboard works by importing source code from a GitHub repository and building it in a clean environment. Binaries cannot be uploaded.
 
-Your app must come with [Debian packaging](https://elementary.io/docs/code/getting-started#packaging). elementary OS uses Debian packages to manage software installation and updates. Your app cannot be downloaded without it. Your Debian packaging must not manually modify filesystem permissions.
-
 Your app may be written in any language, but the front-end must be a native Gtk3 app. Web, Electron, Qt, Java, and other non-native app front-ends will be rejected during the review process. A game may be excepted from this requirement so long as it uses native window decorations and is generally usable on both loDPI and HiDPI displays.
 
 Your app must not attempt to modify, replace, or append software sources on the target system.
+
+### Packaging
+
+Your app must come with [Debian packaging](https://elementary.io/docs/code/getting-started#packaging). elementary OS uses Debian packages to manage software installation and updates. Your app cannot be downloaded without it. Your Debian packaging must not manually modify filesystem permissions.
+
+AppCenter Dashboard and [Houston CI](https://github.com/elementary/houston/wiki/Continuous-Integration) use git branches to determine which version(s) of elementary OS to build for. When the packaging is included in the `master` or there is just a `deb-packaging` branch, a package is only built for the latest elementary OS version (currently Juno).
+
+To target a specific elementary OS version, use a `deb-packaging-[version]` branch. I.e. to target elementary OS Loki, you'll need a branch named `deb-packaging-loki`. These branches are checked when when a new version is submitted to the AppCenter or when Houston CI runs.
+
+### Extensions & Plugins
 
 AppCenter supports publishing apps that meet these requirements; extensions or plugins (eg. to the Panel, System Settings, or other apps) are not currently supported.
 
