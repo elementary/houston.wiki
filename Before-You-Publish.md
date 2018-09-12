@@ -4,7 +4,6 @@ We have a few requirements and suggestions for publishing your app to AppCenter.
 
 The following are **hard requirements for all apps submitted to AppCenter**. Both automated and human reviews will check these requirements before each app and app update is approved and released to users.
 
-
 ## Technical Requirements
 
 Your app must be hosted in a [GitHub repository](https://elementary.io/docs/code/getting-started#pushing-to-github). AppCenter Dashboard works by importing source code from a GitHub repository and building it in a clean environment. Binaries cannot be uploaded.
@@ -49,7 +48,6 @@ Your .desktop file must not contain `NoDisplay=true` or anything else that preve
 
 Your app must install icons to `/usr/share/icons/hicolor` in 32px, 48px, 64px, and 128px. These are the icon sizes that will be displayed in the Applications menu's search, grid, and category views, Multitasking View, the dock, and in AppCenter.
 
-
 ## Legal Requirements
 
 You must have permission to redistribute any software you attempt to publish through AppCenter. If you are not the copyright holder or the source code is not openly licensed, you likely do not have permission to redistribute the software.
@@ -57,7 +55,6 @@ You must have permission to redistribute any software you attempt to publish thr
 You must have permission to use any trademarks in your software or its metadata. You may not publish your app using trademarks reserved by others. 
 
 Your app must comply with all applicable laws as well as the terms of any services your app utilizes.
-
 
 ## Other Publishing Requirements
 
@@ -78,18 +75,19 @@ Your app cannot be an "app store," as ultimately determined by app reviewers. Th
 
 For the best experience, we strongly suggest the following before you publish your app:
 
-
 ## Use a GitHub Organization
 
 Once your app is submitted **you cannot change the GitHub account** that it is linked to. We recommend you use a GitHub organization as the owner of the repository so it can be transferred in the future if you so choose. This also makes it easier to manage community contributions.
 
 Note that anyone with access to the GitHub organization will be able to manage releases and monetization.
 
+## Repository and App ID
+
+While AppCenter Dashboard supports repositories with dashes and underscores, it vastly simplifies things to omit them from your GitHub repository name and subsequently your app ID. Some components in the desktop require workarounds for ID matching with dashes and underscores, so it is typically simpler to stick to all lowercase with no dashes or underscores.
 
 ## Human Interface Guidelines
 
 Apps should generally abide by the [elementary Human Interface Guidelines](https://elementary.io/docs/human-interface-guidelines), especially with regards to [Desktop Integration](https://elementary.io/docs/human-interface-guidelines#desktop-integration). Guidelines around [System Indicators](https://elementary.io/docs/human-interface-guidelines#system-indicators) and [Notifications](https://elementary.io/docs/human-interface-guidelines#notifications) may be strictly enforced, as it is important that apps behave as expected by users.
-
 
 ## Tips for Games
 
