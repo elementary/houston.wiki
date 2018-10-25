@@ -27,12 +27,8 @@ In order to build your app using Houston CI, Travis requires a configuration fil
         packages:
           - libstdc++-5-dev
 
-    cache:
-      directories:
-        - /tmp/liftoff
-
     install:
-      - npm install @elementaryos/houston
+      - npm i -g @elementaryos/houston
 
     script:
       - houston ci
