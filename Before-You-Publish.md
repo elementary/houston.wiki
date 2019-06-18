@@ -12,6 +12,8 @@ Your app may be written in any language, but the front-end must be a native Gtk3
 
 Your app must not attempt to modify, replace, or append software sources on the target system.
 
+Your app must not attempt to modify other apps or system programs.
+
 ### Packaging
 
 Your app must come with [Debian packaging](https://elementary.io/docs/code/getting-started#packaging). elementary OS uses Debian packages to manage software installation and updates. Your app cannot be downloaded without it. Your Debian packaging must not manually modify filesystem permissions.
