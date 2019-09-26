@@ -79,9 +79,15 @@ For the best experience, we strongly suggest the following before you publish yo
 
 ## Use a GitHub Organization
 
-Once your app is submitted **you cannot change the GitHub account** that it is linked to. We recommend you use a GitHub organization as the owner of the repository so it can be transferred in the future if you so choose. This also makes it easier to manage community contributions.
+Once your app is submitted **you cannot change the GitHub account** that it is linked to. We recommend you use a GitHub organization as the owner of the repository so it can be transferred in the future if you so choose. This also makes it easier to manage community contributions. Note that anyone with access to the GitHub organization will be able to manage releases and monetization.
 
-Note that anyone with access to the GitHub organization will be able to manage releases and monetization.
+If you are having trouble getting your organization-owned app to show up in the AppCenter Dashboard: 
+
+1. Ensure your personal organization membership is public
+2. Uninstall the [AppCenter GitHub App](https://github.com/apps/appcenter) from your personal account and organization
+3. [Log out of the AppCenter Dashboard](https://developer.elementary.io/auth/logout)
+4. [Re-add the app integration](https://github.com/apps/appcenter)
+5. Log back into the [AppCenter Dashboard](https://developer.elementary.io/)
 
 ## Repository and App ID
 
