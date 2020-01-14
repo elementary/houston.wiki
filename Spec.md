@@ -10,6 +10,7 @@ Key ideas while brainstorming:
 - Provides reviewer dashboard for approving apps and updates, requesting changes, etc.
 - Deeply integrated with GitHub and other source code repositories (issue tracking, diff-viewing, etc.)
 - Leans on tooling developers are familiar with instead of reinventing things
+- Domain verification
 
 ## Developer Dashboard
 
