@@ -1,4 +1,4 @@
-An idealized specification for the future of houston. Based on our experience building and shipping AppCenter to developers and users for the past three years.
+An idealized specification for the future of Houston. Based on our experience building and shipping AppCenter to developers and users for the past three years.
 
 **WORK IN PROGRESS and under heavy development; consider everything here incomplete and/or up for discussion.**
 
@@ -20,9 +20,26 @@ The most-seen component is a developer dashboard. This dashboard is a place wher
 - Log in (ideally with an existing code hosting account, i.e. GitHub or GitLab)
 - Authorize access to new apps (Houston needs access to read code and create issues for proper integration)
 - View existing apps
-- Submit the latest release for review
+- Submit the latest release for review (could possibly be automated with release tags and webhooks?)
 - Enable monetization (i.e. via Stripe Connect, could be optional per host?)
 
 ## Reviewer Dashboard
 
 For elementary, one of the most important components is the reviewer dashboard. This lets trusted members of the organization view apps (ideally including some aggregate statistics), see submissions, and review or request changes to (polite way of saying "reject") submissions. Submissions include new apps as well as updates to apps.
+
+### Requirements
+
+- Log in
+- View existing apps
+- View new app submissions
+  - Link to source code for manual review/curiosity
+- View app update submissions
+  - Link to diff between current and proposed version (i.e. via GitHub URL)
+- Provide human-review checklist before approving apps and updates
+- Approve new apps and app updates
+- "Request changes" to new apps and app updates
+  - Facilitate filing an issue on the app's issue tracker
+
+## Automated Processes
+
+Most of the actual important magic is in the automated processes behind-the-scenes.
