@@ -1,0 +1,28 @@
+An idealized specification for the future of houston. Based on our experience building and shipping AppCenter to developers and users for the past three years.
+
+**WORK IN PROGRESS and under heavy development; consider everything here incomplete and/or up for discussion.**
+
+Key ideas while brainstorming:
+
+- Flatpak-based
+- Used by multiple high-profile Flatpak stores, i.e. Flathub and elementary AppCenter
+- Provides developer dashboard for submitting/managing apps
+- Provides reviewer dashboard for approving apps and updates, requesting changes, etc.
+- Deeply integrated with GitHub and other source code repositories (issue tracking, diff-viewing, etc.)
+- Leans on tooling developers are familiar with instead of reinventing things
+
+## Developer Dashboard
+
+The most-seen component is a developer dashboard. This dashboard is a place where app developers can log in, view their existing apps, submit new apps, and manage things like monetization status. Ideally this dashboard would also provide valuable aggregate statistics to developers like how many downloads per release, some OS usage information (if deemed valuable), and of course pretty charts.
+
+### Requirements
+
+- Log in (ideally with an existing code hosting account, i.e. GitHub or GitLab)
+- Authorize access to new apps (Houston needs access to read code and create issues for proper integration)
+- View existing apps
+- Submit the latest release for review
+- Enable monetization (i.e. via Stripe Connect, could be optional per host?)
+
+## Reviewer Dashboard
+
+For elementary, one of the most important components is the reviewer dashboard. This lets trusted members of the organization view apps (ideally including some aggregate statistics), see submissions, and review or request changes to (polite way of saying "reject") submissions. Submissions include new apps as well as updates to apps.
