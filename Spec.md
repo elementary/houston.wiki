@@ -1,4 +1,4 @@
-An idealized specification for the future of Houston. Based on our experience building and shipping AppCenter to developers and users for the past three years.
+An idealized specification for the future of Houston. Based on our experience building and shipping AppCenter to developers and users for the past three years, but with the intent to be useful to a wider audience than just elementary.
 
 **WORK IN PROGRESS and under heavy development; consider everything here incomplete and/or up for discussion.**
 
