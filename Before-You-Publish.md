@@ -50,6 +50,8 @@ Your .desktop file must not contain `NoDisplay=true` or anything else that preve
 
 Your app must install icons to `/usr/share/icons/hicolor` in 32px, 48px, 64px, and 128px. These are the icon sizes that will be displayed in the Applications menu's search, grid, and category views, Multitasking View, the dock, and in AppCenter.
 
+Icons should be unique to your app; do not use copies of system icons—though a substantial deviation based on a system icon is acceptable. Icons should also not be confusingly similar to other AppCenter app icons.
+
 ## Legal Requirements
 
 You must have permission to redistribute any software you attempt to publish through AppCenter. If you are not the copyright holder or the source code is not openly licensed, you likely do not have permission to redistribute the software.
