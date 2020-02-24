@@ -38,7 +38,7 @@ AppCenter supports publishing apps that meet these requirements; extensions or p
 
 Your app must install an [appdata.xml file](https://elementary.io/docs/code/getting-started#appdata) to `/usr/share/metainfo`. AppCenter uses this metadata to create a listing for your app. It cannot be displayed in AppCenter without it.
 
-Your appdata.xml file must contain a `screenshot` tag that references a screenshot of your app with elementary OS default settings including the GTK stylesheet, icons, window button position, etc.
+Your appdata.xml file must contain a `screenshot` tag that references a screenshot of your app with elementary OS default settings including the GTK stylesheet, icons, window button position, etc. Screenshots should include the app window itself—including any window borders and shadows—on a transparent background. Screenshots generally should not include the desktop (panel, dock), a wallpaper, or other backgrounds.
 
 Your appdata.xml file must contain a `developer_name` tag that references your name or the name of your organization.
 
