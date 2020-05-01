@@ -1,3 +1,10 @@
+This content has been moved to [docs.elementary.io/develop/appcenter/publishing-updates](https://docs.elementary.io/develop/appcenter/publishing-updates)
+
+<details>
+<summary>Historical contents</summary>
+
+## Publishing Updates
+
 After your app has been published in AppCenter, you can issue a new update at any time by [creating a new release](https://github.com/elementary/houston/wiki/Submission-Process). This will begin the submission process again for your app.
 
 ### Updating Screenshots
@@ -29,3 +36,4 @@ Release descriptions should be accurate, concise, and written for a typical user
 >- Updated VAPIs
 
 Previous release descriptions can remain in your AppData in perpetuity; AppCenter may use these to display cumulative descriptions between an older installed version and the latest version.
+</details>
