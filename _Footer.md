@@ -1,1 +1,1 @@
-AppCenter Dashboard is in rapid development. Information in this wiki may be incomplete or possibly incorrect. If you have any questions please feel free to [file an issue](https://github.com/elementary/houston/issues/new) or [message on gitter](https://gitter.im/elementary/houston).
+Documentation is being moved to [docs.elementary.io/develop/appcenter](https://docs.elementary.io/develop/appcenter). Check there for the latest info.
